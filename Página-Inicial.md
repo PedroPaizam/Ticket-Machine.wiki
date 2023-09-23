@@ -1,1 +1,0 @@
-As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente requisita a compra e insere dinheiro para pagar a passagem, podendo haver trocos. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação, exceto o que foi retirado.
