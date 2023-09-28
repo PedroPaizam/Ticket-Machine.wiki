@@ -6,7 +6,7 @@
 
 [• Diagrama de Casos de Uso](https://github.com/Batacoito/Ticket-Machine/wiki/Diagrama-de-Casos-de-Uso)
 
-[• Casos de Uso]
+## Casos de Uso
 
 > [- CSU01 – Inserir dinheiro ](https://github.com/Batacoito/Ticket-Machine/wiki/CSU01-%E2%80%93-Inserir-dinheiro)
 
