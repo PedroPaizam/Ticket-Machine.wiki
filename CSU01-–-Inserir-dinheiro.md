@@ -6,9 +6,11 @@
 | **Pré-condições** | N/D | 
 | **Pós-condições** | O valor inserido é adicionado ao saldo total disponível | 
 | **Pontos de Inclusão** | N/D | 
-|**Pontos de Extensão** | N/D | 
+| **Pontos de Extensão** | N/D | 
 
-| **Fluxo Principal** |---------------------------------------------|
+
+
+| **Fluxo Principal** |--------|
 | **Ações do Ator** | **Ações do Sistema** |
 | 1. O cliente insere uma nota de papel-moeda | --------------------------------------------- |
 |---------------------------------------------| 2. O sistema mostra uma mensagem informando para o cliente aguardar alguns instantes. |
@@ -17,7 +19,13 @@
 |---------------------------------------------| 5. O sistema informa que a nota de papel-moeda foi aceita.                            |
 |---------------------------------------------| 6. O sistema informa o saldo atual do usuário. Caso de Uso encerrado.                 |
 
-| **Fluxo Exceção 1: 3a. Sistema não valida a nota de papel-moeda.** |
+
+
+
+
+
+
+| **Fluxo Exceção 1: 3a. Sistema não valida a nota de papel-moeda.** |--------|
 | **Ações do Ator** | **Ações do Sistema** |
 |---------------------------------------------| 1. O sistema devolve a nota de papel-moeda.                                           |
 |---------------------------------------------| 2. Enquanto o cliente não retirar a nota de papel-moeda, o sistema informa que a nota de papel-moeda é inválida.                                     |
