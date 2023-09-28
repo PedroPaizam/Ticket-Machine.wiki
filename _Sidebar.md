@@ -9,5 +9,7 @@
 [• Casos de Uso]
 
 > [- CSU01 – Inserir dinheiro ](https://github.com/Batacoito/Ticket-Machine/wiki/CSU01-%E2%80%93-Inserir-dinheiro)
+
 > [- CSU02 – Solicitar bilhete](https://github.com/Batacoito/Ticket-Machine/wiki/CSU02-%E2%80%93-Solicitar-bilhete)
+
 > [- CSU03 – Solicitar troco  ](https://github.com/Batacoito/Ticket-Machine/wiki/CSU03-%E2%80%93-Solicitar-troco)
