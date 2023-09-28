@@ -15,3 +15,15 @@
 > [- CSU02 – Solicitar bilhete](https://github.com/Batacoito/Ticket-Machine/wiki/CSU02-%E2%80%93-Solicitar-bilhete)
 
 > [- CSU03 – Solicitar troco  ](https://github.com/Batacoito/Ticket-Machine/wiki/CSU03-%E2%80%93-Solicitar-troco)
+
+## Projeto Orientado a Objetos
+
+> [- Diagrama de Classes Principal ](https://github.com/Batacoito/Ticket-Machine/wiki/Diagrama-de-Classes-Principal)
+
+> [- Diagrama de Classes de Interação ](https://github.com/Batacoito/Ticket-Machine/wiki/Diagrama-de-Classes-de-Intera%C3%A7%C3%A3o)
+
+> [- Diagrama de Seqüência – Inserir dinheiro ](https://github.com/Batacoito/Ticket-Machine/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Inserir-dinheiro)
+
+> [- Diagrama de Seqüência – Solicitar bilhete ](https://github.com/Batacoito/Ticket-Machine/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Solicitar-bilhete)
+
+> [- Diagrama de Seqüência – Solicitar troco ](https://github.com/Batacoito/Ticket-Machine/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Solicitar-troco)
