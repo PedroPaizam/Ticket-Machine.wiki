@@ -1,4 +1,4 @@
-|Caso de Uso||
+|Caso de Uso| |
 |--------|---------|
 |**Identificador**|CSU01|
 |**Nome**|Inserir dinheiro|
