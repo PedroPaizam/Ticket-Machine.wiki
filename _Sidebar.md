@@ -8,6 +8,8 @@
 
 [• Protótipos](https://github.com/Batacoito/Ticket-Machine/wiki/Prot%C3%B3tipos)
 
+[• Documentos Originais](https://github.com/Batacoito/Ticket-Machine/wiki/seila)
+
 ## Casos de Uso
 
 > [- CSU01 – Inserir dinheiro ](https://github.com/Batacoito/Ticket-Machine/wiki/CSU01-%E2%80%93-Inserir-dinheiro)
